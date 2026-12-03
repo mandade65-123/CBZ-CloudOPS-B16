@@ -199,17 +199,19 @@ done
 --------------------------------------------------------------------------
 
 Script 17: password checker
-
 #!/bin/bash
+
 password="linux"
 input=""
 
-while [ $input != $password ]
+while [ "$input" != "$password" ]
 do
-       echo "Enter Password:"
-       read input
+    echo "Enter Password:"
+    read -s input
 done
+
 echo "Access Granted!"
+
 
 ---------------------------------------------------------------------------
 
