@@ -318,7 +318,7 @@ echo "File created successfully.."
 
  ---------------------------------------------------------------------------
 Script 27: Basic function
-
+#!/bin/bash
 greet()
 {
     echo "Hello..! Welcome to Cloudblitz.."
