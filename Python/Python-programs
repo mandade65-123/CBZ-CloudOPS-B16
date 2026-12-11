@@ -1,0 +1,64 @@
+Program 1: Basic arithmatic operators
+a = 10
+b = 20
+
+print("Addition:", a + b)
+print ("Subtraction:", a - b)
+print("Multiplication:", a * b)
+print("Division:", a / b)
+
+-------------------------------------------------------------------------------
+hw: create a program for shopping bill
+
+---------------------------------------------------------------------------------
+Program 2 : take user input
+name = input("Enter your name: ")
+print ("Hello",name)
+#input() function is used to take input from user. It takes input as string by default. If you want to take input as integer or float, you need to convert it using int() or float() function.
+
+-----------------------------------------------------------------------------------------
+Program 3: calculate sum of two numbers
+
+num1 = int (input ("Enter first number: "))
+num2 = int (input ("Enter second number: "))
+sum = num1 + num2
+print ("The Sum is: ", sum)
+
+-------------------------------------------------------------------------------------
+
+program 4: if-else
+
+age = 18
+if age >= 18 :
+    print ("YOu are eligible to vote")
+else:
+    print ("You are not eligible to vote")
+
+------------------------------------------------------------------------------------
+Program 5 :Devops script
+
+response = input ("Enter application status:")
+if response == "200":
+    print("Application is healthy")
+else:
+    print("Application is down or unhealthy")
+
+-----------------------------------------------------------------------------------
+program 6: if-elif-else
+
+deployemnt = input ("Enter deployment status:")
+if deployemnt == "success":
+    print("Deployment completed successfully")
+elif deployemnt == "failure":
+    print("Deployment failed. check logs")
+else :
+    print ("Deployment is in progress")
+---------------------------------------------------------------------------------   
+
+program 7: for loop
+
+server_list = ["web1", "web2", "db1", "app1"]
+
+for a in server_list:
+    print ("Checking server:", a)
+    
